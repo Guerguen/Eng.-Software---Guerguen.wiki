@@ -1,8 +1,10 @@
 </tbody>
 
 #UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
+
 #ESCOLA POLITÉCNICA
-#Título: "SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP - Sistema de Compra de Lanches - SCL"
+
+#Título: "SISTEMA EMISSOR DE CONHECIMENTO DE TRANSPORTE ELETRÔNICO"
 
 
 Este sistema é um facilitador para a emissão do conhecimento de transporte eletrônico (CT-e) e manifesto eletrônico de documentos fiscais(MDF-e), ambos documentos fiscais obrigatórios, os quais tem por objetivo de registrar as prestações de serviço do transporte de cargas realizadas no Brasil.
