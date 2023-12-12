@@ -29,9 +29,14 @@ Através do servidor em nuvem, o usuário poderá acessar ao seu login da transp
 
 ![image](https://github.com/Guerguen/Eng.-Software---Guerguen/assets/148006758/0b99ebc8-faf2-417a-a584-87604272c96f)
 
+Gerado a partir do DrawIO.
 
 Por se tratar de um sistema emissor de documentos os quais são padronizados pelo SEFAZ, não há novas implementações previstas exceto quando a alguma mudança na legislação, as quais sempre possuem um grande tempo prévio para entrarem em vigor. A última alteração prevista foi anunciada no mês 06/2023, todavia entrará em vigor somente após 31 de janeiro de 2024. Desta forma, sempre que há alguma atualização prevista, há tempo hábil para que os desenvolvedores possam atuar, bem como usualmente não se tratam de mudanças drásticas no processo de emissão de CT-e.
 
 2.2 Objetos/Classes
 
+Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
+
 ![image](https://github.com/Guerguen/Eng.-Software---Guerguen/assets/148006758/cd48b6d8-1952-46ea-bce8-a9d702244fe0)
+
+Gerado a partir do DrawIO.
