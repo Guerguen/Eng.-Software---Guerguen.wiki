@@ -45,4 +45,4 @@ Gerado a partir do DrawIO.
 
 Segue abaixo LINK da planilha com os dados:
 
-https://docs.google.com/spreadsheets/d/1bEcnLfwrmGUtlx_rYVjh0-vfZT21Bpe_/edit?usp=sharing&ouid=106635455836357194424&rtpof=true&sd=true
+https://github.com/Guerguen/Eng.-Software---Guerguen/blob/main/PLANILHA%20USE%20CASE.xlsx
