@@ -40,3 +40,21 @@ Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações
 ![image](https://github.com/Guerguen/Eng.-Software---Guerguen/assets/148006758/cd48b6d8-1952-46ea-bce8-a9d702244fe0)
 
 Gerado a partir do DrawIO.
+
+3 Análise de UCP
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><meta name="sheets-banding" data-sheets-range="B3:F6" data-sheets-banding-properties="{&quot;1&quot;:{&quot;1&quot;:{&quot;2&quot;:2,&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:2533018}},&quot;2&quot;:{&quot;2&quot;:2,&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:16777215}},&quot;3&quot;:1,&quot;4&quot;:{&quot;2&quot;:2,&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:14545648}},&quot;5&quot;:1}}"><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+Estimativa de Valor do Projeto Com Use Case Points |  
+-- | --
+Passo 1: Cálculo do UAW (Unadjusted Actor Weight-Peso do ator não ajustado)‏
+  | Tipo de Ator | Descrição | Peso | N. de Atores | Resultado |  
+  | Ator Simples | Outro sistema acessado através de uma API de programação | 1 | 2 | 3 |  
+  | Ator Médio | Outro sistema acessado interagindo através da rede | 2 | 1 | 3 |  
+  | Ator Complexo | Um usuário interagindo através de uma interface gráfica | 3 | 2 | 5 |  
+  |   |   |   | Total UAW: | 11 |  
+
+<!--EndFragment-->
+</body>
+</html>
