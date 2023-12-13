@@ -45,8 +45,4 @@ Gerado a partir do DrawIO.
 
 Segue abaixo LINK da planilha com os dados:
 
-Para download via GITHUB:
-https://github.com/Guerguen/Eng.-Software---Guerguen/blob/main/PLANILHA%20USE%20CASE.xlsx
-
-Par visualização via Google Drive:
-https://docs.google.com/spreadsheets/d/1bEcnLfwrmGUtlx_rYVjh0-vfZT21Bpe_/edit#gid=714451563
+https://github.com/Guerguen/Eng.-Software---Guerguen/blob/main/PLANILHA%20USE%20CASE.xlsx%20-%20P%C3%A1gina1.pdf
